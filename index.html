@@ -1,0 +1,138 @@
+<!doctype html>
+<html lang="en">
+   <head>
+      <meta charset="UTF-8" />
+      <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+      <link rel="shortcut icon" type="image/x-icon" href="favicon.ico" />
+      <title>LightSport</title>
+      <link href="styles/main.css" rel="stylesheet" />
+      <script src="vendor/gsap/gsap.min.js" defer></script>
+      <script src="vendor/gsap/ScrollTrigger.min.js" defer></script>
+      <script src="vendor/lenis/lenis.min.js" defer></script>
+      <script src="scripts/app.js" defer></script>
+   </head>
+
+   <body>
+      <header class="header-top">
+         <div class="top-line">
+            <div class="top-line__left">
+               <a class="logo" href="#">
+                  <img src="assets/images/logo.svg" alt="Alt" />
+               </a>
+            </div>
+            <div class="top-line__center">
+               <nav class="top-mnu">
+                  <ul>
+                     <li>
+                        <a href="#" data-text="Catalog">Catalog</a>
+                     </li>
+                     <li>
+                        <a href="#" data-text="Delivery">Delivery</a>
+                     </li>
+                     <li>
+                        <a href="#" data-text="Shops">Shops</a>
+                     </li>
+                  </ul>
+               </nav>
+            </div>
+            <div class="top-line__right">
+               <div class="mnu-button">
+                  <button class="mnu-button__menu">
+                     <span></span>
+                     <span></span>
+                  </button>
+               </div>
+               <div class="main-menu-background"></div>
+               <div class="main-menu">
+                  <nav class="main-menu__inner">
+                     <ul>
+                        <li>
+                           <a href="#" data-text="Catalog">Catalog<span></span></a>
+                        </li>
+                        <li>
+                           <a href="#" data-text="Delivery">Delivery<span></span></a>
+                        </li>
+                        <li>
+                           <a href="#" data-text="Shops">Shops<span></span></a>
+                        </li>
+                     </ul>
+                  </nav>
+               </div>
+            </div>
+         </div>
+      </header>
+      <div class="container">
+         <section class="accordion">
+            <div class="accordion__col active" data-parallax-wrapper>
+               <div class="accordion__bg">
+                  <img src="public/images/ready/1.jpg" alt="Alt" data-parallax-target />
+               </div>
+               <div class="accordion__start">Sport</div>
+               <div class="accordion__content">
+                  <div class="accordion__header">
+                     <h2>Sport</h2>
+                  </div>
+                  <div class="accordion__description">We inspire sporting excellence with innovative equipment, technology and support for an active lifestyle. Train and win with gear that helps unleash your potential at every stage of the sports path.</div>
+               </div>
+            </div>
+            <div class="accordion__col" data-parallax-wrapper>
+               <div class="accordion__bg">
+                  <img src="public/images/ready/2.jpg" alt="Alt" data-parallax-target />
+               </div>
+               <div class="accordion__start">Tourism</div>
+               <div class="accordion__content">
+                  <div class="accordion__header">
+                     <h2>Tourism</h2>
+                  </div>
+                  <div class="accordion__description">We create a unique experience for tourists by offering sports equipment, innovative technologies and inspiring routes. Immerse yourself in adventure with gear that connects you to nature and outdoor activities at every stage.</div>
+               </div>
+            </div>
+            <div class="accordion__col" data-parallax-wrapper>
+               <div class="accordion__bg">
+                  <img src="public/images/ready/3.jpg" alt="Alt" data-parallax-target />
+               </div>
+               <div class="accordion__start">Rest</div>
+               <div class="accordion__content">
+                  <div class="accordion__header">
+                     <h2>Rest</h2>
+                  </div>
+                  <div class="accordion__description">We create the perfect vacation by offering comfortable equipment, innovative solutions and inspiration for travel. Relax and enjoy with equipment that makes every moment of your vacation unforgettable and bright.</div>
+               </div>
+            </div>
+         </section>
+         <section class="gallery">
+            <div class="section-head">
+               <h2>Gallery</h2>
+               <div class="section-head__right">
+                  <a class="btn-secondary" href="#">
+                     <span data-text="Full gallery">Full gallery</span>
+                  </a>
+               </div>
+            </div>
+            <div class="gallery__wrapper">
+               <div class="gallery__item">
+                  <a href="#">
+                     <div class="gallery__preview" data-parallax-wrapper>
+                        <img src="public/images/ready/1.jpg" alt="Alt" data-parallax-target />
+                     </div>
+                  </a>
+               </div>
+               <div class="gallery__item">
+                  <a href="#">
+                     <div class="gallery__preview" data-parallax-wrapper>
+                        <img src="public/images/ready/4.jpg" alt="Alt" data-parallax-target />
+                     </div>
+                  </a>
+               </div>
+               <div class="gallery__item">
+                  <a href="#">
+                     <div class="gallery__preview" data-parallax-wrapper>
+                        <img src="public/images/ready/5.jpg" alt="Alt" data-parallax-target />
+                     </div>
+                  </a>
+               </div>
+            </div>
+         </section>
+      </div>
+   </body>
+</html>
